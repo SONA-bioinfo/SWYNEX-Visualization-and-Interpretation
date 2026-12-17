@@ -1,0 +1,116 @@
+
+SWYNEX TASK 3
+VISUALIZATION AND SCIENTIFIC INTERPRETATION
+
+Dataset:
+GSE326778 - Stage-related transcriptional changes in
+HR-positive/HER2-negative breast cancer.
+
+Organism: Homo sapiens
+Platform: GPL96 - Affymetrix Human Genome U133A Array
+
+DATA VALIDATION
+
+Total samples: 1,152
+Total probes: 22,283
+Valid expression values: 25,670,016
+Missing expression values: 0
+Invalid expression values: 0
+
+Sample mapping:
+All 1,152 expression matrix sample IDs were successfully
+matched with the Series Matrix sample titles in identical order.
+
+Clinical metadata:
+All 1,152 samples had successfully extracted AJCC stages.
+
+STAGE DISTRIBUTION
+
+Stage I: 195 samples
+Stage IIA: 342 samples
+Stage IIB: 227 samples
+Stage III: 187 samples
+Stage IV: 201 samples
+
+Interpretation:
+Stage IIA represented the largest group (342 samples),
+whereas Stage III represented the smallest group (187 samples).
+
+This chart describes the composition of the dataset.
+It does not establish population-level cancer prevalence
+or differences in clinical outcomes.
+
+VISUALIZATION 1:
+STAGE-WISE EXPRESSION DISTRIBUTION
+
+The boxplot compares normalized expression measurements
+across the five AJCC stages.
+
+It provides a descriptive overview of the overall
+expression-value distributions within each stage.
+
+Limitation:
+The measurements are pooled across probes and samples.
+This does not identify individual differentially expressed
+genes or establish statistically significant stage effects.
+
+VISUALIZATION 2:
+GENE EXPRESSION HEATMAP
+
+The heatmap displays the 30 most variable probes among
+50 selected samples, with 10 samples selected from each stage.
+
+Expression values were standardized using row-wise Z-scores.
+
+Interpretation:
+The visualization allows exploratory inspection of relative
+expression patterns across the selected probes and samples.
+
+Limitation:
+The 50 samples were selected as the first 10 samples
+available in each stage, not randomly.
+The selected probes are variable probes, not necessarily
+statistically significant stage-associated genes.
+
+VISUALIZATION 3:
+PROBE MEAN EXPRESSION VS VARIABILITY
+
+Mean expression and standard deviation were calculated
+for all 22,283 probes across 1,152 samples.
+
+Interpretation:
+The scatter plot provides an overview of the relationship
+between average expression and expression variability.
+
+Limitation:
+This analysis does not identify stage-associated genes
+or establish differential expression.
+
+OVERALL SCIENTIFIC CONCLUSION
+
+The visualizations provide descriptive and exploratory
+insights into the GSE326778 breast cancer expression dataset.
+
+The dataset contains five AJCC clinical stage groups,
+with 1,152 samples and 22,283 probes.
+
+The sample metadata and expression matrix were matched
+successfully, enabling stage-wise exploratory visualization.
+
+However, these visualizations alone cannot establish
+statistically significant differential gene expression,
+causal relationships, validated biomarkers, prognosis,
+or clinical diagnostic performance.
+
+Further statistical analyses, including appropriate
+differential expression testing, multiple-testing correction,
+and independent validation, would be necessary to investigate
+stage-associated molecular changes.
+
+DATA SOURCE
+
+NCBI Gene Expression Omnibus:
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326778
+
+Platform:
+GPL96 - Affymetrix Human Genome U133A Array
